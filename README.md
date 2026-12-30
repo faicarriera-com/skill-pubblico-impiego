@@ -46,7 +46,11 @@ Vuoi allenarti subito? Prova i [quiz di pubblico impiego](https://faicarriera.co
 - [Diritto amministrativo](https://github.com/faicarriera-com/skill-diritto-amministrativo)
 - [Enti locali (TUEL)](https://github.com/faicarriera-com/skill-enti-locali)
 - [Anticorruzione e trasparenza](https://github.com/faicarriera-com/skill-anticorruzione-trasparenza)
+- [Informatica](https://github.com/faicarriera-com/skill-informatica-concorsi)
+- [Inglese](https://github.com/faicarriera-com/skill-inglese-concorsi)
 - [Ragionamento logico](https://github.com/faicarriera-com/skill-ragionamento-logico)
+
+Scadenze dei concorsi nel tuo calendario: [calendario-concorsi](https://github.com/faicarriera-com/calendario-concorsi).
 
 Trovi tutto su [github.com/faicarriera-com](https://github.com/faicarriera-com). Su [faicarriera.com](https://faicarriera.com/?utm_source=github&utm_medium=referral&utm_campaign=skill-pubblico-impiego) trovi i bandi di concorso aggiornati, i quiz e il tutor AI completo.
 
